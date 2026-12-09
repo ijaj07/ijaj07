@@ -1,107 +1,124 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Ijaj%20Ahmed&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=AI%20%7C%20Software%20Engineering%20%7C%20Open%20Source&descAlignY=65"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:112d4e,100:0969da&height=210&section=header&text=Ijaj%20Ahmed&fontSize=55&fontColor=ffffff&desc=Software%20Engineering%20%7C%20AI%20%7C%20Open%20Source&descSize=17&descAlignY=65"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Backend+%26+Software+Developer;Building+Intelligent+Systems;Always+Learning+Something+New" alt="Typing SVG"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0969DA?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ijaj-ahmed-6a9483399/)
+[![Email](https://img.shields.io/badge/Email-30363D?style=flat-square&logo=gmail&logoColor=white)](mailto:iamijaj007@gmail.com)
+![Location](https://img.shields.io/badge/Assam-India-30363D?style=flat-square)
 
 </div>
 
----
+## About
 
-## 👨‍💻 About Me
+Software developer and MCA graduate from Assam Engineering College, with experience in backend engineering, machine learning and data-driven research.
 
-- 🎓 MCA Graduate — Assam Engineering College
-- 💼 Former Technology Intern at HDFC Bank
-- 🧠 Interested in AI, NLP and Generative AI
-- ⚙️ Passionate about scalable backend systems
-- 🌱 Exploring open-source development
-- 📍 Assam, India
+Previously a Technology Intern at HDFC Bank, where I worked on a microservices-based recommendation platform involving distributed services, caching and fault tolerance.
 
----
+I am interested in building reliable software, reproducible data pipelines and understanding the security of open-source ecosystems.
 
-## 🛠️ Tech Stack
+- **Education:** MCA, Assam Engineering College
+- **Experience:** Former Technology Intern, HDFC Bank
+- **Interests:** Software engineering, dependency analysis, AI/ML and open-source security
 
-### Programming Languages
+## Technical Stack
+
+**Languages**
 
 ![Languages](https://skillicons.dev/icons?i=python,java,cpp,dart)
 
-### AI & Machine Learning
+**Backend & Infrastructure**
 
-![AI](https://skillicons.dev/icons?i=pytorch,sklearn)
+![Backend](https://skillicons.dev/icons?i=spring,fastapi,docker,linux,aws)
 
-`NLP` `Transformers` `Hugging Face` `LLMs` `RAG` `LangChain` `FAISS`
+**Data & Machine Learning**
 
-### Application Development
+![Data](https://skillicons.dev/icons?i=pytorch,sklearn,postgres,mysql,redis)
 
-![Development](https://skillicons.dev/icons?i=spring,fastapi,flutter,nodejs,express)
+`NumPy` · `Pandas` · `Hugging Face` · `Transformers`
 
-### Databases
+**Development Tools**
 
-![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,redis)
+![Tools](https://skillicons.dev/icons?i=git,github,githubactions,bash,vscode)
 
-### Cloud & DevOps
+## Engineering & Research
 
-![DevOps](https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,linux)
+### XETU — Neural Machine Translation
 
----
+English–Assamese machine translation using fine-tuned open-source Transformer models.
 
-## 🚀 Featured Projects
+- Dataset preprocessing and model training pipelines
+- Quantitative evaluation using BLEU metrics
+- Integration of model inference with application services
 
-| Project | Description |
-|---------|-------------|
-| **XETU** | English–Assamese neural machine translation using fine-tuned Transformer models. |
-| **TrustSync** | Intelligent banking notification routing and fallback engine. |
-| **Insurance Recommendation System** | Microservices-based recommendation platform developed during my internship. |
+| Translation Direction | BLEU |
+| :--- | ---: |
+| Assamese → English | 34.62 |
+| English → Assamese | 26.78 |
 
----
+`Python` `PyTorch` `Hugging Face` `NLP`
 
-## 🔭 Currently Exploring
+### Insurance Recommendation System
 
-- Retrieval-Augmented Generation (RAG)
-- AI-powered document intelligence
-- Distributed systems and microservices
-- Data structures and algorithms
-- Open-source software development
+Developed during my technology internship at HDFC Bank.
 
----
+- Microservices-based architecture
+- Rule-based recommendation pipeline
+- REST API integration, caching and fault tolerance
+- Collaborative development in an Agile environment
 
-## 📊 GitHub Analytics
+`Java` `Spring Boot` `PostgreSQL` `Redis` `REST APIs`
+
+### TrustSync — Notification Reliability System
+
+A fallback-based architecture for reliable banking notifications.
+
+- Multi-channel notification orchestration
+- Acknowledgement and retry mechanisms
+- Analysis of notification delivery reliability
+
+`Node.js` `Express` `Flutter` `REST APIs`
+
+## Current Areas of Exploration
+
+- Software supply chain security
+- Direct and transitive dependency analysis
+- Software Bills of Materials (SBOMs)
+- Open-source vulnerability intelligence
+- Reproducible data collection and analysis
+- Automated testing and continuous integration
+
+### Open Source Security Tools
+
+Currently exploring the following projects and their applications:
+
+| Project | Focus |
+| :--- | :--- |
+| [OpenSSF Scorecard](https://github.com/ossf/scorecard) | Repository security posture |
+| [Syft](https://github.com/anchore/syft) | SBOM generation |
+| [GUAC](https://github.com/guacsec/guac) | Supply chain knowledge graphs |
+| [OSV](https://osv.dev/) | Open-source vulnerability intelligence |
+
+## GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ijaj07&theme=tokyonight&hide_border=true&show_icons=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ijaj07&show_icons=true&theme=github_dark&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ijaj07&theme=tokyonight&hide_border=true&layout=compact"/>
-
-<img width="70%" src="https://nirzak-streak-stats.vercel.app/?user=ijaj07&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ijaj07&layout=compact&theme=github_dark&hide_border=true"/>
 
 </div>
 
----
+## Contribution Activity
 
-## 📈 Contribution Graph
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ijaj07&bg_color=0d1117&color=00C9FF&line=00C9FF&point=ffffff&area=true&hide_border=true)
+![Activity](https://github-readme-activity-graph.vercel.app/graph?username=ijaj07&theme=github-dark&hide_border=true&area=true)
 
 ---
 
-## 🌐 Connect With Me
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ijaj-ahmed-6a9483399/)
+Building reliable software through experimentation, documentation and continuous learning.
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamijaj007@gmail.com)
-
-![Profile Views](https://komarev.com/ghpvc/?username=ijaj07&color=00C9FF&style=for-the-badge)
-
-</div>
-
-<div align="center">
-
-**Building technology that solves meaningful problems.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0969da&height=100&section=footer"/>
 
 </div>
