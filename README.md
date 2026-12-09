@@ -1,67 +1,124 @@
+
 <div align="center">
 
-# Ijaj Ahmed
-
-**Software engineer · backend systems · reproducible ML research · open-source security**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:112d4e,100:0969da&height=210&section=header&text=Ijaj%20Ahmed&fontSize=55&fontColor=ffffff&desc=Software%20Engineering%20%7C%20AI%20%7C%20Open%20Source&descSize=17&descAlignY=65"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0969DA?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ijaj-ahmed-6a9483399/)
 [![Email](https://img.shields.io/badge/Email-30363D?style=flat-square&logo=gmail&logoColor=white)](mailto:iamijaj007@gmail.com)
-![Location](https://img.shields.io/badge/Assam,_India-30363D?style=flat-square)
+![Location](https://img.shields.io/badge/Assam-India-30363D?style=flat-square)
 
 </div>
 
 ## About
 
-MCA graduate from Assam Engineering College. I build backend services and
-data/ML pipelines, and I care about whether they are reliable, tested and
-reproducible. I'm currently moving into software supply chain security,
-focusing on how risk is inherited through dependencies.
+Software developer and MCA graduate from Assam Engineering College, with experience in backend engineering, machine learning and data-driven research.
 
-Previously a Technology Intern at HDFC Bank, working on a microservices-based
-recommendation platform (caching, fault tolerance, REST integration, Agile team).
+Previously a Technology Intern at HDFC Bank, where I worked on a microservices-based recommendation platform involving distributed services, caching and fault tolerance.
 
-## Featured work
+I am interested in building reliable software, reproducible data pipelines and understanding the security of open-source ecosystems.
 
-### 🔐 [dependency-risk-lab](https://github.com/ijaj07/dependency-risk-lab) <!-- add link only once public -->
-Do repositories with weaker security practices inherit more known-vulnerable
-dependencies? A Python pipeline combining OpenSSF Scorecard, Syft SBOMs and OSV
-queries, with the dataset, method and limitations published.
-`Python` `SBOM` `OSV` `Scorecard` `pytest` `GitHub Actions`
+- **Education:** MCA, Assam Engineering College
+- **Experience:** Former Technology Intern, HDFC Bank
+- **Interests:** Software engineering, dependency analysis, AI/ML and open-source security
 
-### 🌐 [XETU](https://github.com/ijaj07/XETU): English–Assamese machine translation
-Fine-tuned open-source Transformer models for a low-resource language pair, with
-preprocessing, training and BLEU evaluation.
+## Technical Stack
 
-| Direction | BLEU |
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=python,java,cpp,dart)
+
+**Backend & Infrastructure**
+
+![Backend](https://skillicons.dev/icons?i=spring,fastapi,docker,linux,aws)
+
+**Data & Machine Learning**
+
+![Data](https://skillicons.dev/icons?i=pytorch,sklearn,postgres,mysql,redis)
+
+`NumPy` · `Pandas` · `Hugging Face` · `Transformers`
+
+**Development Tools**
+
+![Tools](https://skillicons.dev/icons?i=git,github,githubactions,bash,vscode)
+
+## Engineering & Research
+
+### XETU — Neural Machine Translation
+
+English–Assamese machine translation using fine-tuned open-source Transformer models.
+
+- Dataset preprocessing and model training pipelines
+- Quantitative evaluation using BLEU metrics
+- Integration of model inference with application services
+
+| Translation Direction | BLEU |
 | :--- | ---: |
 | Assamese → English | 34.62 |
 | English → Assamese | 26.78 |
 
-`Python` `PyTorch` `Hugging Face`
+`Python` `PyTorch` `Hugging Face` `NLP`
 
-### 📨 [TrustSync](https://github.com/ijaj07/TrustSync): reliable notification delivery
-Fallback-based architecture for banking notifications: multi-channel
-orchestration, acknowledgements and retries.
-`Node.js` `Express` `Flutter`
+### Insurance Recommendation System
 
-## Skills
+Developed during my technology internship at HDFC Bank.
 
-| Area | Tools |
+- Microservices-based architecture
+- Rule-based recommendation pipeline
+- REST API integration, caching and fault tolerance
+- Collaborative development in an Agile environment
+
+`Java` `Spring Boot` `PostgreSQL` `Redis` `REST APIs`
+
+### TrustSync — Notification Reliability System
+
+A fallback-based architecture for reliable banking notifications.
+
+- Multi-channel notification orchestration
+- Acknowledgement and retry mechanisms
+- Analysis of notification delivery reliability
+
+`Node.js` `Express` `Flutter` `REST APIs`
+
+## Current Areas of Exploration
+
+- Software supply chain security
+- Direct and transitive dependency analysis
+- Software Bills of Materials (SBOMs)
+- Open-source vulnerability intelligence
+- Reproducible data collection and analysis
+- Automated testing and continuous integration
+
+### Open Source Security Tools
+
+Currently exploring the following projects and their applications:
+
+| Project | Focus |
 | :--- | :--- |
-| Languages | Python · Java · C++ |
-| Backend | Spring Boot · FastAPI · Node.js · REST · Redis · PostgreSQL · MySQL |
-| ML / Data | PyTorch · Hugging Face · scikit-learn · NumPy · Pandas |
-| Tooling | Git · GitHub Actions · Docker · Linux · Bash |
-| Learning (in progress) | OpenSSF Scorecard · Syft · OSV · GUAC |
+| [OpenSSF Scorecard](https://github.com/ossf/scorecard) | Repository security posture |
+| [Syft](https://github.com/anchore/syft) | SBOM generation |
+| [GUAC](https://github.com/guacsec/guac) | Supply chain knowledge graphs |
+| [OSV](https://osv.dev/) | Open-source vulnerability intelligence |
 
-## Working principles
-
-- Report limitations alongside results.
-- Make experiments reproducible: pinned versions, documented setup, committed data.
-- Test the parts that can silently go wrong.
+## GitHub Statistics
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=ijaj07&show_icons=true&theme=github_dark&hide_border=true&hide=stars)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ijaj07&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ijaj07&layout=compact&theme=github_dark&hide_border=true"/>
+
+</div>
+
+## Contribution Activity
+
+![Activity](https://github-readme-activity-graph.vercel.app/graph?username=ijaj07&theme=github-dark&hide_border=true&area=true)
+
+---
+
+<div align="center">
+
+Building reliable software through experimentation, documentation and continuous learning.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0969da&height=100&section=footer"/>
 
 </div>
