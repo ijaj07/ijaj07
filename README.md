@@ -19,7 +19,7 @@ I am interested in building reliable software, reproducible data pipelines and u
 
 - **Education:** MCA, Assam Engineering College
 - **Experience:** Former Technology Intern, HDFC Bank
-- **Interests:** Software engineering, dependency analysis, AI/ML and open-source security
+- **Interests:** Software engineering, Data Analysis, AI/ML and open-source security
 
 ## Technical Stack
 
