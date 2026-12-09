@@ -5,7 +5,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0969DA?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ijaj-ahmed-6a9483399/)
 [![Email](https://img.shields.io/badge/Email-30363D?style=flat-square&logo=gmail&logoColor=white)](mailto:iamijaj007@gmail.com)
-![Location](https://img.shields.io/badge/Assam-India-30363D?style=flat-square)
+
 
 </div>
 
@@ -99,19 +99,7 @@ Currently exploring the following projects and their applications:
 | [GUAC](https://github.com/guacsec/guac) | Supply chain knowledge graphs |
 | [OSV](https://osv.dev/) | Open-source vulnerability intelligence |
 
-## GitHub Statistics
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ijaj07&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ijaj07&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
-
-## Contribution Activity
-
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=ijaj07&theme=github-dark&hide_border=true&area=true)
 
 ---
 
